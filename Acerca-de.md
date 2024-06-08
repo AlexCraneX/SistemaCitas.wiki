@@ -1,0 +1,1 @@
+Este programa se realiza bajo instrucción academica, el programa está destinado a crear citas en consulta, así como dar de alta pacientes, doctores, creación de citas y visualizar en su base de datos lo creado.
